@@ -8,6 +8,20 @@ It's important to note that the reference branch for the customization is `osm-i
 ### Update theme
 If you need to update the theme clone the repository and update the variables in https://github.com/osmItalia/tasking-manager/blob/osm-ita/frontend/src/assets/styles/_variables.scss. Create a new commit in the branch `osm-ita` and push it: this will build a new image tagged with the commit SHA and a tag `osm-ita`.
 
+```
+git clone https://github.com/osmItalia/tasking-manager.git
+git fetch origin osm-ita
+git checkout osm-ita
+# update code
+git add .
+git commit -m "description"
+git push
+```
+
 ### Release a tagged version
 Tagging is useful to keep track of the previous versions that were released (along with the customizations) so that we have the ability to rollback in case of problems with the new release. Tags should keep the same version number as `hotosm/tasking-manager` and add `-osmit` suffix (example: based on the v5.5.1 -> v5.5.1-osmit). It's advised not to create multiple tags over the same release and not to override existing tags, instead, deployment should rely on the commit SHA.
- 
+
+```
+git tag v5.5.1-osmit
+git push --tags
+```
