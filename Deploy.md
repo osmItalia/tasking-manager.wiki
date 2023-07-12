@@ -22,7 +22,7 @@ frontend:
     container_name: tm-frontend
 ```
 Use correct the tag you want to deploy.
-```
+```bash
 cd /srv
 cp /srv/tasking-manager/* /srv/custom   # update the copy of the current configuration
 cd /srv/tasking-manager/
