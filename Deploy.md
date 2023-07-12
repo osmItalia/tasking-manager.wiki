@@ -30,4 +30,4 @@ docker-compose pull
 docker-compose up -d
 ``` 
 
-**NOTE: docker images use a lot of space, sometimes could be helpful to run `docker system prune` to clean up unused images.
+**NOTE**: docker images use a lot of space, sometimes could be helpful to run `docker system prune` to clean up unused images.
